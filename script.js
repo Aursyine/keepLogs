@@ -1,3 +1,4 @@
+console.log("keepLog JavaScript loaded!");
 const SUPABASE_URL = "https://alhiaagzjkfyrgugrttr.supabase.co";
 const SUPABASE_KEY = "sb_publishable_P7OAIMRHkgn0KtURU2qrGA_88M9XWyf";
 
