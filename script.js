@@ -1,8 +1,8 @@
-console.log("keepLog JavaScript loaded!");
+
 const SUPABASE_URL = "https://alhiaagzjkfyrgugrttr.supabase.co";
 const SUPABASE_KEY = "sb_publishable_P7OAIMRHkgn0KtURU2qrGA_88M9XWyf";
 
-const supabase = window.supabase.createClient(
+const supabaseClient = window.supabase.createClient(
     SUPABASE_URL,
     SUPABASE_KEY
 );
@@ -15,7 +15,7 @@ form.addEventListener("submit", async function (e) {
     const email = document.getElementById("email").value;
     const password = document.getElementById("password").value;
 
-    const { data, error } = await supabase.auth.signInWithPassword({
+    const { data, error } = await supabaseClient.auth.signInWithPassword({
         email: email,
         password: password
     });
